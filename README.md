@@ -94,7 +94,7 @@ It is **not intended** for short-horizon trading strategies or buy–sell signal
 
 If you use this repository, please cite:
 
-> *[Eddy Suprihadi]*, “Explainable Ensemble Learning for Predicting Stock Market Crises: Calibration, Threshold Optimization, and Robustness Analysis”, *[Information (Switzerland)]*.
+> Suprihadi, E., Danila, N., Ali, Z., & Ananta, G. P. (2026). Explainable Ensemble Learning for Predicting Stock Market Crises: Calibration, Threshold Optimization, and Robustness Analysis. Information, 17(2), 114. https://doi.org/10.3390/info17020114.
 
 ---
 
