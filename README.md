@@ -2,7 +2,7 @@
 
 This repository provides the **data, code, and summary outputs** used in the study:
 
-**“Interpretable and Calibrated Ensemble Learning for Stock Market Crash Early-Warning.”**
+**“Explainable Ensemble Learning for Predicting Stock Market Crises: Calibration, Threshold Optimization, and Robustness Analysis.”**
 
 The goal of this project is to develop an **interpretable, calibrated machine-learning framework** for detecting stock market crashes as **rare-event early-warning signals**, rather than short-term trading predictions.
 
@@ -94,7 +94,7 @@ It is **not intended** for short-horizon trading strategies or buy–sell signal
 
 If you use this repository, please cite:
 
-> *[Authors]*, “Interpretable and Calibrated Ensemble Learning for Stock Market Crash Early-Warning,” *[Journal name]*, forthcoming.
+> *[Eddy Suprihadi]*, “Explainable Ensemble Learning for Predicting Stock Market Crises: Calibration, Threshold Optimization, and Robustness Analysis”, *[Information (Switzerland)]*.
 
 ---
 
